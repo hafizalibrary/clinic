@@ -86,22 +86,33 @@ footer a{color:var(--main)}
 <script>
 {
 const cases=[
- {id:"case-1",no:"١",title:"ثِقَلُ اللام والنون",sub:"الاعتماد بظهر اللسان",
-  complaint:"طالبةٌ تنطق اللام والنون <b>بظهر لسانها</b>، فيخرج الحرفان ثقيلين عميقين.",
+ {id:"lam",alias:["case-1"],no:"١",title:"حرف اللام",sub:"ثِقَلُ اللام والاعتماد بظهر اللسان",yt:"bNqBT4CIT6I",
+  complaint:"طالبةٌ تنطق اللام <b>بظهر لسانها</b>، فيخرج الحرف ثقيلًا عميقًا.",
   a:{src:"lam-a.mp4"},b:{src:"lam-b.mp4"},right:"b",
   why:{src:"lam-why.mp4",text:"هذا ما وقعت فيه الطالبة بعينه. يقول الشيخ: «يعني تفخيمٌ على الضغط إلى خلف الفم، ليست كذلك في اللغة العربية»."},
   see:[
-   {src:"lam-way.mp4",h:"اللام: طريقٌ يسلكه الصوت",p:"يخرج الصوت من الداخل، فيجد المخرج <span class='key'>مسدودًا بقرع اللسان</span>، <span class='key'>فينحرف يمينًا ويسارًا</span>، ثم يتابع طريقه إلى خارج الفم. وهذه صفة الانحراف."},
-   {src:"nun-way.mp4",h:"النون: قرعٌ وغنّة",p:"<span class='key'>طرف اللسان يقرع</span> ما يحاذيه من الحنك الأعلى ويقفل المخرج، ومعه <span class='key'>الغنّة من الخيشوم</span>. فاسمعي: «أن أن أن… نا نو ني»."},
-   {src:"nun-half.mp4",h:"النون نصفان",p:"<span class='key'>نصفٌ لساني ونصفٌ خيشومي</span>، ومجموعهما يشكّل حرف النون. فلا عمل لظهر اللسان فيها."}
+   {src:"lam-way.mp4",h:"اللام: طريقٌ يسلكه الصوت",p:"يخرج الصوت من الداخل، فيجد المخرج <span class='key'>مسدودًا بقرع اللسان</span>، <span class='key'>فينحرف يمينًا ويسارًا</span>، ثم يتابع طريقه إلى خارج الفم. وهذه صفة الانحراف."}
   ],
   rx:[
    "اقرعي اللام على مخرجها <b>بخفّة واعتدال</b>، فهي من حروف الذَّلاقة.",
    "أرخي <b>مقدمة اللسان</b>، ولا تُشنّجي لسانك كلّه.",
    "اعتمدي على <b>كامل الحافة الأمامية</b> للسان، لا على ظهره.",
    "وجّهي الصوت إلى <b>جانبي اللسان</b>، ولا تحبسيه عند اللثة.",
-   "انطقي متتابعًا: <b>«أَنْ… أَلْ»</b> حتى تتلمّسي الفرق بين المخرجين.",
-   "طبّقي على: <span class='ayah'>﴿لَّآيَةً لِّقَوْمٍ﴾</span>، <span class='ayah'>﴿جَعَلْنَا﴾</span>، <span class='ayah'>﴿أَنزَلْنَا﴾</span>."
+   "طبّقي على: <span class='ayah'>﴿جَعَلْنَا﴾</span>، <span class='ayah'>﴿أَنزَلْنَا﴾</span>، <span class='ayah'>﴿قُلْ هُوَ﴾</span>."
+  ]},
+ {id:"nun",no:"٢",title:"حرف النون",sub:"النون نصفان: لسانيّ وخيشوميّ",yt:"h59PkWYI0bk",
+  complaint:"طالبةٌ تنطق النون <b>بظهر لسانها</b> أو تُضعف غنّتها، فلا تخرج النون بنصفيها.",
+  see:[
+   {src:"nun-way.mp4",h:"النون: قرعٌ وغنّة",p:"<span class='key'>طرف اللسان يقرع</span> ما يحاذيه من الحنك الأعلى ويقفل المخرج، ومعه <span class='key'>الغنّة من الخيشوم</span>. فاسمعي: «أن أن أن… نا نو ني»."},
+   {src:"nun-half.mp4",h:"النون نصفان",p:"<span class='key'>نصفٌ لساني ونصفٌ خيشومي</span>، ومجموعهما يشكّل حرف النون. فلا عمل لظهر اللسان فيها."}
+  ],
+  rx:[
+   "اجعلي <b>طرف اللسان</b> يقرع اللثة، وأرخي ظهره، ثم انطقي: «أَنْ… نَا نُو نِي».",
+   "أطبقي طرف اللسان على اللثة <b>إطباقًا تامًّا</b>؛ فلا يخرج من الفم شيءٌ من صوت النون.",
+   "انطقي <b>«أَنْ… أَلْ»</b> وتلمّسي الفرق: صوت النون من الأنف، وصوت اللام من جانبي اللسان.",
+   "أمسكي أنفك وانطقي «أَنْ»: إن انقطع الصوت <b>فالغنّة صحيحة</b>.",
+   "أبقي طرف اللسان <b>ثابتًا</b> على مخرجه مع الغنّة، ولا تقلقليه.",
+   "طبّقي على: <span class='ayah'>﴿أَنْعَمْتَ﴾</span>، <span class='ayah'>﴿نَسْتَعِينُ﴾</span>، <span class='ayah'>﴿مِنْهُمْ﴾</span>."
   ]}
 ];
 const $=s=>document.querySelector(s);
@@ -110,27 +121,27 @@ const tools=`<div class="tools"><button type="button" data-act="play">▶ تشغ
 let cur;
 function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
 function render(){
- const id=(location.hash||'').slice(1);cur=cases.find(c=>c.id===id)||cases[0];
- $('#cases').innerHTML=cases.map(c=>`<a href="#${c.id}" ${c===cur?'aria-current="page"':''}>ملف ${c.no}: ${c.title}<span>${c.sub}</span></a>`).join('')+`<a href="#" aria-disabled="true" style="opacity:.55">حالات قادمة<span>تُضاف تباعًا</span></a>`;
+ const id=(location.hash||'').slice(1);cur=cases.find(c=>c.id===id||(c.alias||[]).includes(id))||cases[0];
+ $('#cases').innerHTML=cases.map(c=>`<a href="#${c.id}" ${c===cur?'aria-current="page"':''}>${c.title}<span>${c.sub}</span></a>`).join('')+`<a href="#" aria-disabled="true" style="opacity:.55">حالات قادمة<span>تُضاف تباعًا</span></a>`;
  const ticks=store(cur.id)||[];
  $('#case').innerHTML=`
- <section><span class="step">الحالة</span><h2>ملف ${cur.no}: ${cur.title}</h2><div class="complaint">${cur.complaint}</div></section>
- <section><span class="step">١ · ميِّزي</span><h2>أيُّ اللامين هي الصحيحة؟</h2><p class="lead">اسمعي المقطعين بصوت الشيخ د. أيمن سويد، ثم اختاري.</p>
+ <section><span class="step">الحالة</span><h2>${cur.title}</h2><div class="complaint">${cur.complaint}</div></section>
+ ${cur.a?`<section><span class="step">١ · ميِّزي</span><h2>أيُّ اللامين هي الصحيحة؟</h2><p class="lead">اسمعي المقطعين بصوت الشيخ د. أيمن سويد، ثم اختاري.</p>
   <div class="pair">
    <div class="clip" id="ca">${vid(cur.a.src)}<h3>🅰️</h3>${tools}</div>
    <div class="clip" id="cb">${vid(cur.b.src)}<h3>🅱️</h3>${tools}</div>
   </div>
   <div class="ask"><button type="button" data-pick="a">🅰️ هي الصحيحة</button><button type="button" data-pick="b">🅱️ هي الصحيحة</button></div>
   <div class="verdict" id="verdict" aria-live="polite"></div>
- </section>
- <section><span class="step">٢ · أبصري الصواب</span><h2>انظري إلى الحرف بعينٍ جديدة</h2><p class="lead">جرّبي زر «بطيء» لتسمعي تفاصيل لم تنتبهي لها.</p>
+ </section>`:''}
+ <section><span class="step">${cur.a?'٢ · ':'١ · '}أبصري الصواب</span><h2>انظري إلى الحرف بعينٍ جديدة</h2><p class="lead">جرّبي زر «بطيء» لتسمعي تفاصيل لم تنتبهي لها.</p>
   ${cur.see.map(s=>`<div class="see"><div class="clip">${vid(s.src)}${tools}</div><div><h3>${s.h}</h3><p>${s.p}</p></div></div>`).join('')}
  </section>
- <section><span class="step">٣ · الوصفة</span><h2>تدرّبي، وضعي علامةً على كل خطوة</h2>
+ <section><span class="step">${cur.a?'٣ · ':'٢ · '}الوصفة</span><h2>تدرّبي، وضعي علامةً على كل خطوة</h2>
   <ol class="rx">${cur.rx.map((r,i)=>`<li><label><input type="checkbox" id="${cur.id}-rx${i}" data-i="${i}" ${ticks.includes(i)?'checked':''}><span>${r}</span></label></li>`).join('')}</ol>
   <div class="done" id="done"></div>
  </section>`;
- $('#foot').innerHTML=`المقاطع من «سلسلة الحروف العربية» للشيخ د. أيمن رشدي سويد حفظه الله: <a href="https://www.youtube.com/watch?v=bNqBT4CIT6I">حرف اللام</a> · <a href="https://www.youtube.com/watch?v=h59PkWYI0bk">حرف النون</a><br>لعرض حالةٍ على العيادة: @Hafiza_Library_bot`;
+ $('#foot').innerHTML=`المقاطع من «سلسلة الحروف العربية» للشيخ د. أيمن رشدي سويد حفظه الله: <a href="https://www.youtube.com/watch?v=${cur.yt}">${cur.title}</a><br>لعرض حالةٍ على العيادة: @Hafiza_Library_bot`;
  updDone();
 }
 function updDone(){const n=document.querySelectorAll('ol.rx input:checked').length,t=cur.rx.length;$('#done').textContent=n===t?'تمّت الوصفة كاملة 🤍 اعرضي قراءتكِ على شيختكِ.':(n?`أتممتِ ${n} من ${t}`:'')}
